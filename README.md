@@ -2,7 +2,12 @@
 
 **A training-free matching framework for few-shot blade anomaly detection via feature and novelty calibration**
 
-> **Release status: Code coming soon.** The source code and full reproduction files will be made publicly available upon acceptance of the paper. This repository currently serves as the ReSCAD project page. The installation, pretrained-weight, inference, and evaluation instructions below describe the planned full release; the corresponding implementation files are not yet included in this project-page snapshot.
+> [!IMPORTANT]
+> **Code coming soon**
+>
+> The source code and full reproduction files will be publicly released upon acceptance of the paper.
+>
+> This repository currently serves as the ReSCAD project page. The installation, pretrained-weight, inference, and evaluation instructions below describe the planned full release; the corresponding implementation files are not yet included in this project-page snapshot.
 
 ## Method overview
 
